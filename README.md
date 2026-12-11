@@ -312,7 +312,7 @@ inactive **employee** until the admin approves it. Vendors cannot sign up.
 
 | Page | Employee | Manager | Procurement | Admin | Vendor |
 |---|---|---|---|---|---|
-| Own requests (create, edit, cancel) | ✓ | ✓ | ✓ | | |
+| Own requests (create, edit, cancel) | ✓ | ✓ | | | |
 | Approve / reject (own department, not own) | | ✓ | | escalated only | |
 | RFQs, comparison, purchase orders, deliveries | | | ✓ | orders: view only | |
 | Vendor directory | | | ✓ | view only | |
