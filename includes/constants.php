@@ -27,7 +27,7 @@ const ROLE_LABELS = [
 const STAFF_ROLES = [ROLE_EMPLOYEE, ROLE_MANAGER, ROLE_PROCUREMENT, ROLE_ADMIN];
 
 // Roles that may raise purchase requests.
-const REQUESTER_ROLES = [ROLE_EMPLOYEE, ROLE_MANAGER, ROLE_PROCUREMENT];
+const REQUESTER_ROLES = [ROLE_EMPLOYEE, ROLE_MANAGER];
 
 // ---- Purchase request statuses -----------------------------------
 const REQ_DRAFT     = 'Draft';
